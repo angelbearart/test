@@ -1,0 +1,14 @@
+{
+  "devDependencies": {
+    "@types/three": "^0.183.1",
+    "supabase": "^2.77.0"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.5.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.577.0",
+    "motion": "^12.35.1",
+    "tailwind-merge": "^3.5.0",
+    "three": "^0.183.2"
+  }
+}
